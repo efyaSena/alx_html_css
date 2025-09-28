@@ -1,0 +1,40 @@
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    margin: 0;
+    padding: 10px 0;
+    background-color: pink;
+}
+
+header a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+a:hover {
+    color: red;
+}
+
+main { 
+    flex: auto;
+    display: flex; 
+    flex-direction: row;
+}
+
+article {
+    flex: 2;
+    overflow-y: auto;
+}
+
+aside {
+    flex: 1;
+    overflow-y: auto;
+}
+
+footer {
+    
+}
