@@ -1,0 +1,265 @@
+*,
+*::after,
+*::before {
+  margin: 0;
+}
+
+:root {
+  --coral: #ff6565;
+  --dark: #071629;
+  --light: #ffffff;
+  --cta-btn-border-radius: 22px;
+  --sans-serif-font: 'Source Sans Pro', sans-serif;
+  font-family: var(--sans-serif-font);
+}
+
+body {
+  width: 100%;
+  max-width: 100vw;
+  font-family: var(--sans-serif-font);
+  text-align: center;
+}
+
+button {
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.container {
+  padding-left: 1.5em;
+  padding-right: 1.5em;
+}
+
+.call-to-action-btn {
+  margin: auto;
+  margin-top: 1em;
+  margin-bottom: 4em;
+  border-radius: var(--cta-btn-border-radius);
+  padding: 1em 3em;
+  background-color: var(--coral);
+  color: var(--light);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.hero-section {
+  background-image: url(resource/images/headphones_hero_1.jpg);
+  background-repeat: none;
+  background-size: cover;
+  width: 100%;
+  height: auto;
+  padding-bottom: 4em;
+}
+
+.hero-section .nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+   padding: 1em 3em;
+}
+
+.hero-section .nav-left {
+  display: flex;
+  align-items: center;
+  gap: 1.5em; /* space between hamburger and logo */
+}
+
+.hero-section .nav-left button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.hero-section .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2em;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: var(--light);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.nav-links li a:hover {
+  color: var(--coral);
+}
+
+
+.hero-section .nav-bar button {
+  background-color: transparent;
+}
+
+.hero-section article h1 {
+  align-items: center;
+  font-size: 32px;
+  color: var(--light);
+  margin-top: 7em;
+  width: 70%;
+}
+
+.hero-section article h2 {
+  font-size: 16px;
+  color: var(--light);
+  margin: auto;
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+   width: 50%;
+}
+
+.hero-section article p {
+  font-size: 16px;
+  color: var(--light);
+  margin: auto;
+  width: 80%;
+}
+
+.text-section-1 {
+  background-image: linear-gradient(
+      rgba(7, 22, 41, 0.85), 
+      rgba(7, 22, 41, 0.85)
+    ),
+    url("resource/images/background-section.jpg"); /* <-- your background image path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: var(--light);
+  text-align: center;
+  padding: 7em 2em; /* same spacing, just more balanced */
+}
+
+
+.text-section-1 p {
+  width: 80%;
+  max-width: 800px;
+  margin: 5em auto;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: var(--light);
+}
+
+
+.text-section-1 section {
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    gap: 5em;
+}
+
+/* === ICONS SECTION === */
+.container-text-section-1 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;  /* centers all icons horizontally */
+  align-items: center;      /* vertically aligns them if needed */
+  gap: 4em;                 /* space between each icon box */
+  margin: 0 auto;           /* centers the container itself */
+  width: 80%;               /* keeps it neat and not too wide */
+  text-align: center;       /* centers the text below icons */
+}
+
+.container-text-section-1 div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 200px;         /* keeps each icon block tidy */
+}
+
+.container-text-section-1 img {
+  width: 80px;              /* adjust as needed */
+  height: auto;
+  margin-bottom: 1em;
+}
+
+.container-text-section-1 p {
+  font-size: 14px;
+  color: var(--light);
+}
+
+
+
+
+.info-section {
+  background-image: linear-gradient(
+      rgba(7, 22, 41, 0.85),
+      rgba(7, 22, 41, 0.85)
+    ),
+    url("resource/images/headphones_hero_2.jpg"); /* your image path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: var(--light);
+  text-align: center;
+  padding: 6em 2em;
+}
+
+ 
+
+.info-section p {
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.8;
+  font-size: 1.1rem;
+  color: var(--light);
+}
+
+/* === DOTS SECTION === */
+.dot-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2em;
+}
+/* ===== FOOTER SECTION ===== */
+.footer-section {
+  background-color: var(--dark);
+  color: var(--light);
+  padding: 4em 2em 2em;
+  text-align: center;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  margin: 0 auto 2em;
+  gap: 2em;
+}
+
+.footer-logo {
+  width: 120px;
+  height: auto;
+}
+
+
+.footer-socials {
+  display: flex;
+  gap: 1.5em;
+}
+
+.footer-socials img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1);
+  transition: filter 0.3s ease;
+}
+
+.footer-socials img:hover {
+  filter: brightness(0) invert(0.7) sepia(1) hue-rotate(-20deg) saturate(3);
+}
+
+.footer-credit {
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
